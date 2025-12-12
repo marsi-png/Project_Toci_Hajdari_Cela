@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Project Toci Hajdari Cela',
-  description: 'Web application project',
+  title: 'UniProject - University Project Management',
+  description: 'University Project Management System for FTI students and professors',
 }
 
 export default function RootLayout({
